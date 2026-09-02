@@ -3939,5 +3939,498 @@
       "AI Deployment"
     ],
     "date": "2026-07-25"
+  },
+  {
+    "name": "img2threejs",
+    "link": "https://github.com/img2threejs/img2threejs",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Multimodal AI",
+      "Content Generation with AI"
+    ],
+    "description": "Open-source pipeline that reconstructs a reference image as a procedural, code-only Three.js 3D model through an AI-assisted, quality-gated build process.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "ODS (Osmantic)",
+    "link": "https://github.com/Osmantic/ODS",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "AI Deployment",
+      "LLMOps"
+    ],
+    "description": "One-command deployment stack that turns a personal computer into a private local AI server, bundling local LLM inference, RAG, voice, and workflow-automation tools.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Open Knowledge Format (OKF)",
+    "link": "https://github.com/GoogleCloudPlatform/knowledge-catalog/tree/main/okf",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "RAG (Retrieval-Augmented Generation)",
+      "Agent Memory"
+    ],
+    "description": "Open, vendor-neutral markdown+YAML specification from Google Cloud for representing knowledge as portable files that AI agents and RAG pipelines can consume.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Molt (NVIDIA-NeMo)",
+    "link": "https://github.com/NVIDIA-NeMo/labs-molt",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Machine Learning",
+      "AI Agents"
+    ],
+    "description": "Lightweight, PyTorch-native reinforcement learning framework from NVIDIA (Ray + vLLM + AutoModel) for training agentic, tool-using LLMs at scale.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Magnific — The Prompting Handbook",
+    "link": "https://www.magnific.com/academy/prompt-guide",
+    "difficulty": "Intermediate",
+    "type": "Book",
+    "categories": [
+      "Prompt Engineering",
+      "Multimodal AI"
+    ],
+    "description": "Downloadable 2026 prompting handbook covering frontier image and video generation models and how to prompt them for product, marketing, and cinematic work.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "SkillsMP",
+    "link": "https://skillsmp.com/es/search",
+    "difficulty": "Unspecified",
+    "type": "Tool",
+    "categories": [
+      "AI Agents",
+      "Agent Development"
+    ],
+    "description": "Searchable marketplace and directory of agent skills for Claude, ChatGPT, and Codex, filterable by category, author, popularity, and occupation.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "AIRI (moeru-ai)",
+    "link": "https://github.com/moeru-ai/airi",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "AI Assistants",
+      "Multimodal AI"
+    ],
+    "description": "Open-source, self-hosted AI virtual companion with real-time voice chat, game-playing ability, and VRM/Live2D avatar support.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Kronos",
+    "link": "https://github.com/shiyu-coder/Kronos",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Deep Learning",
+      "Data Analysis"
+    ],
+    "description": "Open-source foundation model that treats financial candlestick data as a language, enabling time-series forecasting across 45+ exchanges.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "AgentEnv (kvcache-ai)",
+    "link": "https://github.com/kvcache-ai/AgentEnv",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "AI Agents",
+      "Machine Learning"
+    ],
+    "description": "Rust-based distributed platform running large numbers of Firecracker micro-VM environments for agentic reinforcement-learning training at scale.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Persona (xikhar)",
+    "link": "https://github.com/xikhar/persona",
+    "difficulty": "Unspecified",
+    "type": "Tool",
+    "categories": [
+      "AI Assistants",
+      "Multimodal AI"
+    ],
+    "description": "Small cross-platform desktop app that adds a responsive, animated VRM character overlay to real-time voice conversations.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Thinking Orbs",
+    "link": "https://orbs.jakubantalik.com/",
+    "difficulty": "Unspecified",
+    "type": "Tool",
+    "categories": [
+      "AI Applications",
+      "Multimodal AI"
+    ],
+    "description": "Collection of nine hand-tuned 'thinking orb' loading-indicator animations designed as a UI component for conversational AI and agent interfaces.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Clauddy",
+    "link": "https://github.com/renatoaug/claude-usage-monitor",
+    "difficulty": "Unspecified",
+    "type": "Tool",
+    "categories": [
+      "LLMOps",
+      "Model Management"
+    ],
+    "description": "macOS menu-bar app that visualizes real-time Claude Code token usage, session limits, and per-model breakdown via a pixel-art dashboard.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Canvas UI",
+    "link": "https://canvasui.dev/",
+    "difficulty": "Unspecified",
+    "type": "Tool",
+    "categories": [
+      "AI Applications",
+      "MCP (Model Context Protocol)"
+    ],
+    "description": "Open-source, framework-agnostic library of 35+ copy-paste HTML/WebGL canvas components with MCP support so AI coding assistants can browse and install them.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Google Skills",
+    "link": "https://www.skills.google/",
+    "difficulty": "Beginner",
+    "type": "Course",
+    "categories": [
+      "Introduction to AI and Fundamental Concepts",
+      "AI for Productivity"
+    ],
+    "description": "Google's free training and certification platform for AI and cloud skills, offering skill badges, courses, and hands-on labs.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "AI Engineering From Scratch",
+    "link": "https://aiengineeringfromscratch.com/",
+    "difficulty": "Intermediate",
+    "type": "Course",
+    "categories": [
+      "Deep Learning",
+      "Large Language Models (LLMs)",
+      "AI Agents"
+    ],
+    "description": "Free, open-source curriculum of 500+ lessons plus a companion book teaching AI engineering from raw math — backpropagation, tokenizers, attention, and agent loops.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "OntoBricks",
+    "link": "https://github.com/databrickslabs/ontobricks",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "RAG (Retrieval-Augmented Generation)",
+      "Data Analysis"
+    ],
+    "description": "Databricks Labs web app that turns Unity Catalog tables into a queryable, LLM-assisted knowledge graph via OWL, R2RML, and SHACL.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "OpenSandbox",
+    "link": "https://github.com/opensandbox-group/OpenSandbox",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "AI Deployment",
+      "AI Agents"
+    ],
+    "description": "Open-source, CNCF-listed platform providing secure Docker/Kubernetes sandboxes with multi-language SDKs for coding agents, GUI automation, and RL training.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "LongCat-Video",
+    "link": "https://github.com/meituan-longcat/LongCat-Video",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Multimodal AI",
+      "Content Generation with AI"
+    ],
+    "description": "Meituan's open-weight 13.6B-parameter video model unifying text-to-video, image-to-video, video continuation, and avatar generation.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "OpenSEO",
+    "link": "https://github.com/every-app/open-seo",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "AI Automation",
+      "Data Analysis"
+    ],
+    "description": "Self-hostable, open-source SEO platform with MCP integration so agents like Claude Code can query SEO data directly.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "4DAnyone",
+    "link": "https://github.com/ant-research/4DAnyone",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Deep Learning",
+      "Multimodal AI"
+    ],
+    "description": "Early-stage Ant Research project that synthesizes multi-view videos from a single monocular video for 4D Gaussian Splatting reconstruction.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "DART",
+    "link": "https://github.com/mkturkcan/DART",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Deep Learning",
+      "Image Analysis with AI"
+    ],
+    "description": "Training-free framework that converts Meta's SAM3 into a real-time, open-vocabulary, multi-class object detector with TensorRT export.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "OpenMontage",
+    "link": "https://github.com/calesthio/OpenMontage",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "Content Generation with AI",
+      "AI Automation"
+    ],
+    "description": "Open-source agentic video-production system that automates end-to-end video creation through Claude Code or Cursor with 60+ provider integrations.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Hyper-Extract",
+    "link": "https://github.com/yifanfeng97/Hyper-Extract",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "RAG (Retrieval-Augmented Generation)",
+      "Document Processing"
+    ],
+    "description": "LLM-powered knowledge-extraction framework that converts unstructured text into knowledge graphs and hypergraphs via more than ten extraction engines.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "freephdlabor",
+    "link": "https://github.com/ltjed/freephdlabor",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "AI Agents",
+      "Multi-Agent Systems"
+    ],
+    "description": "Open-source multi-agent framework that automates the scientific research lifecycle, from hypothesis generation to experiments and LaTeX paper writing.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "The AI-Native SDLC Playbook",
+    "link": "https://claude.com/blog/the-ai-native-sdlc-playbook",
+    "difficulty": "Intermediate",
+    "type": "Book",
+    "categories": [
+      "LLMOps",
+      "AI Deployment"
+    ],
+    "description": "Anthropic's operational playbook on restructuring the software development lifecycle around AI coding agents such as Claude Code.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "MiniMax-H3",
+    "link": "https://github.com/MiniMax-AI/MiniMax-H3",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Multimodal AI",
+      "Content Generation with AI"
+    ],
+    "description": "MiniMax's open-weight, omni-modal generative model producing up to 15 seconds of 2K video with native stereo audio from text, image, or multimodal inputs.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "PDF Inspector (Firecrawl)",
+    "link": "https://github.com/firecrawl/pdf-inspector",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "Document Processing",
+      "RAG (Retrieval-Augmented Generation)"
+    ],
+    "description": "Rust library from the Firecrawl team that classifies and extracts text from PDFs for downstream LLM and RAG pipelines, without OCR.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Crawl4AI",
+    "link": "https://github.com/unclecode/crawl4ai",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "Web Scraping with AI",
+      "RAG (Retrieval-Augmented Generation)"
+    ],
+    "description": "Widely-adopted Python crawler that converts web pages into clean, LLM-ready Markdown with targeted, LLM-directed extraction.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "browser-use",
+    "link": "https://github.com/browser-use/browser-use",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "AI Agents",
+      "Web Scraping with AI"
+    ],
+    "description": "Python library that lets an LLM agent control a web browser through natural-language instructions, one of the most popular agentic browsing tools.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Lightpanda",
+    "link": "https://github.com/lightpanda-io/browser",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Web Scraping with AI",
+      "AI Agents"
+    ],
+    "description": "Headless browser built from scratch in Zig — not a Chromium or WebKit fork — designed for AI agents, with native agent mode and MCP support; currently in beta.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "speech-to-speech (Hugging Face)",
+    "link": "https://github.com/huggingface/speech-to-speech",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "Multimodal AI",
+      "AI Assistants"
+    ],
+    "description": "Hugging Face's modular voice-agent pipeline (VAD, STT, LLM, TTS) with an OpenAI Realtime-compatible API and fully swappable components.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "VoxCPM",
+    "link": "https://github.com/OpenBMB/VoxCPM",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Multimodal AI",
+      "Content Generation with AI"
+    ],
+    "description": "Open-source text-to-speech and voice-cloning model supporting 30 languages, voice design, and cloning from a short sample.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Orca",
+    "link": "https://github.com/stablyai/orca",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "AI Agents",
+      "Agent Development"
+    ],
+    "description": "Y Combinator-backed agentic development environment that runs multiple coding agents (Codex, Claude Code, OpenCode, and more) in parallel, each in its own git worktree.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "SkillUI",
+    "link": "https://github.com/amaancoderx/npxskillui",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "Applications of LLMs",
+      "AI Applications"
+    ],
+    "description": "CLI that extracts the design system — colors, typography, components — from an existing site or repo and packages it as a reusable AI coding-agent skill.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "web-design (xiaopu-ai)",
+    "link": "https://github.com/xiaopu-ai/web-design",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "Applications of LLMs",
+      "Content Generation with AI"
+    ],
+    "description": "Coding-agent skill that enforces a spec-first workflow: it analyzes requirements and references, writes a design document, then generates code that follows it.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "diagram-design (cathrynlavery)",
+    "link": "https://github.com/cathrynlavery/diagram-design",
+    "difficulty": "Intermediate",
+    "type": "Tool",
+    "categories": [
+      "AI Applications",
+      "Document Processing"
+    ],
+    "description": "Coding-agent skill that generates 27 types of self-styled HTML/SVG diagrams matching a brand's colors and fonts, with light, dark, and editorial variants.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Building Adaptive AI Agents (DeepLearning.AI x Oracle)",
+    "link": "https://www.deeplearning.ai/courses/building-adaptive-ai-agents",
+    "difficulty": "Intermediate",
+    "type": "Course",
+    "categories": [
+      "AI Agents",
+      "Agent Development"
+    ],
+    "description": "DeepLearning.AI short course with Oracle teaching three approaches to building agents that improve over time via skill pipelines and code knowledge graphs.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "Agent Memory: Building Memory-Aware Agents (DeepLearning.AI x Oracle)",
+    "link": "https://www.deeplearning.ai/courses/agent-memory-building-memory-aware-agents",
+    "difficulty": "Intermediate",
+    "type": "Course",
+    "categories": [
+      "Agent Memory",
+      "AI Agents"
+    ],
+    "description": "DeepLearning.AI and Oracle short course on building persistent memory systems for agents, covering memory managers, semantic tool retrieval, and memory extraction and consolidation.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "AI Coding Workflows: From Cloud to Local (DeepLearning.AI x JetBrains)",
+    "link": "https://www.deeplearning.ai/courses/ai-coding-workflows-from-cloud-to-local",
+    "difficulty": "Intermediate",
+    "type": "Course",
+    "categories": [
+      "LLMOps",
+      "AI Deployment"
+    ],
+    "description": "JetBrains-taught DeepLearning.AI short course on moving AI coding workflows between cloud-based and local development environments.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "AI Code Review (DeepLearning.AI x Qodo)",
+    "link": "https://www.deeplearning.ai/courses/ai-code-review",
+    "difficulty": "Intermediate",
+    "type": "Course",
+    "categories": [
+      "LLMOps",
+      "AI Automation"
+    ],
+    "description": "Qodo-taught DeepLearning.AI short course on building an AI code-review agent that reviews before a PR, with full codebase context and risk-based triage.",
+    "date": "2026-09-02"
+  },
+  {
+    "name": "OpenViking",
+    "link": "https://github.com/volcengine/OpenViking",
+    "difficulty": "Advanced",
+    "type": "Tool",
+    "categories": [
+      "Agent Memory",
+      "RAG (Retrieval-Augmented Generation)"
+    ],
+    "description": "ByteDance/Volcengine's open-source, self-evolving context database unifying agent memory, knowledge RAG, and skills through a filesystem-style protocol.",
+    "date": "2026-09-02"
   }
 ]
