@@ -32,7 +32,7 @@ Unreal Engine stable version referenced: **UE 5.8** (released at State of Unreal
 | [Palmier Pro](https://github.com/palmier-io/palmier-pro) | Open-source macOS video editor with generative AI on the timeline and a built-in MCP server for Claude/Codex/Cursor. |
 | [codebase-memory-mcp (DeusData)](https://github.com/DeusData/codebase-memory-mcp) | High-performance MCP server that indexes codebases into a knowledge graph, cutting token usage up to 99%. |
 | [MinerU](https://github.com/opendatalab/mineru) | Document parser converting PDFs, Office files, and images into LLM-ready Markdown/JSON for agentic workflows. |
-| [Free LLM API Resources](https://github.com/cheahjs/free-llm-api-resources) | Actively maintained list of free LLM inference providers accessible via API. |
+| [Free LLM API Resources](https://github.com/mnfst/awesome-free-llm-apis) | Actively maintained list of free LLM inference providers accessible via API. |
 | [EverOS (EverMind-AI)](https://github.com/EverMind-AI/EverOS) | Local-first, Markdown-native portable memory layer giving AI agents durable long-term memory across apps. |
 | [NVIDIA NeMo Speech](https://github.com/NVIDIA-NeMo/Speech) | NVIDIA's generative AI framework for speech models: ASR, TTS, and speech LLMs. |
 | [Skills.sh — The Agent Skills Directory](https://www.skills.sh/) | Vercel's open directory for discovering and installing reusable Agent Skills for Claude Code, Cursor, and more. |
